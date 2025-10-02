@@ -1,0 +1,171 @@
+2025-09-24 17:10:02,609 - INFO - ============================================================
+2025-09-24 17:10:02,609 - INFO - Daily KPI WhatsApp Sender - Starting
+2025-09-24 17:10:02,609 - INFO - Version: Production Ready | Store: Happy Aging
+2025-09-24 17:10:02,609 - INFO - ============================================================
+2025-09-24 17:10:02,622 - INFO - Not scheduled time. Current NY time: 16:10 (target: 08:00)
+2025-09-24 17:10:02,622 - INFO - Use --run-now to override schedule
+2025-09-24 17:10:02,622 - INFO - Exiting - not scheduled time and --run-now not specified
+2025-09-24 17:10:02,622 - INFO - Script exiting with code: 0
+2025-09-24 17:10:08,066 - INFO - ============================================================
+2025-09-24 17:10:08,066 - INFO - Daily KPI WhatsApp Sender - Starting
+2025-09-24 17:10:08,067 - INFO - Version: Production Ready | Store: Happy Aging
+2025-09-24 17:10:08,067 - INFO - ============================================================
+2025-09-24 17:10:08,067 - INFO - MOCK MODE enabled for testing
+2025-09-24 17:10:08,067 - INFO - Running immediately (--run-now flag)
+2025-09-24 17:10:08,077 - INFO - Using yesterday's date (NY timezone): 2025-09-23
+2025-09-24 17:10:08,077 - INFO - State manager initialized (directory: .state)
+2025-09-24 17:10:08,077 - INFO - Already sent KPIs for 2025-09-23
+2025-09-24 17:10:08,077 - INFO - KPIs for 2025-09-23 already sent. Use --force to resend.
+2025-09-24 17:10:08,077 - INFO - Script exiting with code: 0
+2025-09-24 17:10:11,231 - INFO - ============================================================
+2025-09-24 17:10:11,232 - INFO - Daily KPI WhatsApp Sender - Starting
+2025-09-24 17:10:11,232 - INFO - Version: Production Ready | Store: Happy Aging
+2025-09-24 17:10:11,232 - INFO - ============================================================
+2025-09-24 17:10:11,232 - INFO - MOCK MODE enabled for testing
+2025-09-24 17:10:11,232 - INFO - Running immediately (--run-now flag)
+2025-09-24 17:10:11,241 - INFO - Using yesterday's date (NY timezone): 2025-09-23
+2025-09-24 17:10:11,241 - INFO - State manager initialized (directory: .state)
+2025-09-24 17:10:11,241 - INFO - Initializing automation components...
+2025-09-24 17:10:11,241 - INFO - Triple Whale connector initialized for: shop-happy-aging.myshopify.com
+2025-09-24 17:10:11,242 - INFO - KPI Processor initialized with field mappings
+2025-09-24 17:10:11,242 - INFO - WhatsApp sender initialized (provider: unofficial, mock: True)
+2025-09-24 17:10:11,242 - INFO - Processing KPI automation for 2025-09-23
+2025-09-24 17:10:11,242 - INFO - Step 1: Fetching KPI data...
+2025-09-24 17:10:11,242 - INFO - Fetching KPIs for Happy Aging store (date: 2025-09-23)
+2025-09-24 17:10:11,245 - INFO - Generated realistic KPIs for 2025-09-23
+2025-09-24 17:10:11,245 - INFO - Step 2: Processing KPI data...
+2025-09-24 17:10:11,245 - INFO - Processing KPI data...
+2025-09-24 17:10:11,245 - INFO - Processed KPIs: Revenue $10,379.65, ROAS 2.53
+2025-09-24 17:10:11,245 - INFO - Step 3: Formatting WhatsApp message...
+2025-09-24 17:10:11,245 - INFO - Formatting WhatsApp message in Portuguese...
+2025-09-24 17:10:11,245 - INFO - Portuguese message formatted successfully
+2025-09-24 17:10:11,245 - INFO - Step 4: Sending WhatsApp message...
+2025-09-24 17:10:11,245 - INFO - MOCK MODE: Simulating WhatsApp message send
+2025-09-24 17:10:11,245 - INFO - Message that would be sent:
+2025-09-24 17:10:11,245 - INFO - --------------------------------------------------
+2025-09-24 17:10:11,245 - INFO -   Faturamento
+2025-09-24 17:10:11,245 - INFO -   Site: $7,520.00
+2025-09-24 17:10:11,245 - INFO -   Amazon: $2,859.65
+2025-09-24 17:10:11,245 - INFO -   Tik Tok Shop: $0
+2025-09-24 17:10:11,245 - INFO -   Blended Sales: $10,379.65
+2025-09-24 17:10:11,245 - INFO -   
+2025-09-24 17:10:11,245 - INFO -   •  Gasto em ads: $4,101.52
+2025-09-24 17:10:11,245 - INFO -   •  ROAS: 2,53
+2025-09-24 17:10:11,245 - INFO -   •  Novos assinantes: 21
+2025-09-24 17:10:11,245 - INFO -   •  Cancelamentos: 10
+2025-09-24 17:10:11,245 - INFO -   •  Total de assinantes: 3166
+2025-09-24 17:10:11,245 - INFO -   •  CAC: $195.31
+2025-09-24 17:10:11,245 - INFO -   •  Taxa de conversão: 1.4%
+2025-09-24 17:10:11,245 - INFO - --------------------------------------------------
+2025-09-24 17:10:11,245 - INFO - Mock WhatsApp send completed successfully
+2025-09-24 17:10:11,245 - INFO - Marked 2025-09-23 as sent
+2025-09-24 17:10:11,245 - INFO - ============================================================
+2025-09-24 17:10:11,245 - INFO - SUCCESS: KPI automation completed for 2025-09-23
+2025-09-24 17:10:11,245 - INFO - Happy Aging daily KPIs sent to WhatsApp successfully!
+2025-09-24 17:10:11,246 - INFO - ============================================================
+2025-09-24 17:10:11,246 - INFO - Script exiting with code: 0
+2025-09-24 17:10:19,443 - INFO - ============================================================
+2025-09-24 17:10:19,443 - INFO - Daily KPI WhatsApp Sender - Starting
+2025-09-24 17:10:19,443 - INFO - Version: Production Ready | Store: Happy Aging
+2025-09-24 17:10:19,443 - INFO - ============================================================
+2025-09-24 17:10:19,443 - INFO - MOCK MODE enabled for testing
+2025-09-24 17:10:19,443 - INFO - Running immediately (--run-now flag)
+2025-09-24 17:10:19,453 - INFO - Using yesterday's date (NY timezone): 2025-09-23
+2025-09-24 17:10:19,453 - INFO - State manager initialized (directory: .state)
+2025-09-24 17:10:19,453 - INFO - Already sent KPIs for 2025-09-23
+2025-09-24 17:10:19,453 - INFO - KPIs for 2025-09-23 already sent. Use --force to resend.
+2025-09-24 17:10:19,453 - INFO - Script exiting with code: 0
+2025-09-24 17:10:28,771 - INFO - ============================================================
+2025-09-24 17:10:28,772 - INFO - Daily KPI WhatsApp Sender - Starting
+2025-09-24 17:10:28,772 - INFO - Version: Production Ready | Store: Happy Aging
+2025-09-24 17:10:28,772 - INFO - ============================================================
+2025-09-24 17:10:28,772 - INFO - MOCK MODE enabled for testing
+2025-09-24 17:10:28,772 - INFO - Running immediately (--run-now flag)
+2025-09-24 17:10:28,781 - INFO - Using yesterday's date (NY timezone): 2025-09-23
+2025-09-24 17:10:28,782 - INFO - State manager initialized (directory: .state)
+2025-09-24 17:10:28,782 - INFO - Initializing automation components...
+2025-09-24 17:10:28,782 - INFO - Triple Whale connector initialized for: shop-happy-aging.myshopify.com
+2025-09-24 17:10:28,782 - INFO - KPI Processor initialized with field mappings
+2025-09-24 17:10:28,782 - INFO - WhatsApp sender initialized (provider: unofficial, mock: True)
+2025-09-24 17:10:28,782 - INFO - Processing KPI automation for 2025-09-23
+2025-09-24 17:10:28,782 - INFO - Step 1: Fetching KPI data...
+2025-09-24 17:10:28,782 - INFO - Fetching KPIs for Happy Aging store (date: 2025-09-23)
+2025-09-24 17:10:28,783 - INFO - Generated realistic KPIs for 2025-09-23
+2025-09-24 17:10:28,783 - INFO - Step 2: Processing KPI data...
+2025-09-24 17:10:28,783 - INFO - Processing KPI data...
+2025-09-24 17:10:28,783 - INFO - Processed KPIs: Revenue $10,379.65, ROAS 2.53
+2025-09-24 17:10:28,783 - INFO - Step 3: Formatting WhatsApp message...
+2025-09-24 17:10:28,783 - INFO - Formatting WhatsApp message in Portuguese...
+2025-09-24 17:10:28,783 - INFO - Portuguese message formatted successfully
+2025-09-24 17:10:28,783 - INFO - Step 4: Sending WhatsApp message...
+2025-09-24 17:10:28,783 - INFO - MOCK MODE: Simulating WhatsApp message send
+2025-09-24 17:10:28,783 - INFO - Message that would be sent:
+2025-09-24 17:10:28,783 - INFO - --------------------------------------------------
+2025-09-24 17:10:28,783 - INFO -   Faturamento
+2025-09-24 17:10:28,783 - INFO -   Site: $7,520.00
+2025-09-24 17:10:28,783 - INFO -   Amazon: $2,859.65
+2025-09-24 17:10:28,783 - INFO -   Tik Tok Shop: $0
+2025-09-24 17:10:28,783 - INFO -   Blended Sales: $10,379.65
+2025-09-24 17:10:28,783 - INFO -   
+2025-09-24 17:10:28,783 - INFO -   •  Gasto em ads: $4,101.52
+2025-09-24 17:10:28,783 - INFO -   •  ROAS: 2,53
+2025-09-24 17:10:28,783 - INFO -   •  Novos assinantes: 21
+2025-09-24 17:10:28,783 - INFO -   •  Cancelamentos: 10
+2025-09-24 17:10:28,784 - INFO -   •  Total de assinantes: 3166
+2025-09-24 17:10:28,784 - INFO -   •  CAC: $195.31
+2025-09-24 17:10:28,784 - INFO -   •  Taxa de conversão: 1.4%
+2025-09-24 17:10:28,784 - INFO - --------------------------------------------------
+2025-09-24 17:10:28,784 - INFO - Mock WhatsApp send completed successfully
+2025-09-24 17:10:28,784 - INFO - Marked 2025-09-23 as sent
+2025-09-24 17:10:28,784 - INFO - ============================================================
+2025-09-24 17:10:28,784 - INFO - SUCCESS: KPI automation completed for 2025-09-23
+2025-09-24 17:10:28,784 - INFO - Happy Aging daily KPIs sent to WhatsApp successfully!
+2025-09-24 17:10:28,784 - INFO - ============================================================
+2025-09-24 17:10:28,784 - INFO - Script exiting with code: 0
+2025-09-24 17:10:36,408 - INFO - ============================================================
+2025-09-24 17:10:36,409 - INFO - Daily KPI WhatsApp Sender - Starting
+2025-09-24 17:10:36,409 - INFO - Version: Production Ready | Store: Happy Aging
+2025-09-24 17:10:36,409 - INFO - ============================================================
+2025-09-24 17:10:36,409 - INFO - MOCK MODE enabled for testing
+2025-09-24 17:10:36,409 - INFO - Running immediately (--run-now flag)
+2025-09-24 17:10:36,409 - INFO - Using specified date: 2025-09-22
+2025-09-24 17:10:36,409 - INFO - State manager initialized (directory: .state)
+2025-09-24 17:10:36,409 - INFO - Initializing automation components...
+2025-09-24 17:10:36,409 - INFO - Triple Whale connector initialized for: shop-happy-aging.myshopify.com
+2025-09-24 17:10:36,409 - INFO - KPI Processor initialized with field mappings
+2025-09-24 17:10:36,409 - INFO - WhatsApp sender initialized (provider: unofficial, mock: True)
+2025-09-24 17:10:36,409 - INFO - Processing KPI automation for 2025-09-22
+2025-09-24 17:10:36,409 - INFO - Step 1: Fetching KPI data...
+2025-09-24 17:10:36,409 - INFO - Fetching KPIs for Happy Aging store (date: 2025-09-22)
+2025-09-24 17:10:36,410 - INFO - Generated realistic KPIs for 2025-09-22
+2025-09-24 17:10:36,410 - INFO - Step 2: Processing KPI data...
+2025-09-24 17:10:36,410 - INFO - Processing KPI data...
+2025-09-24 17:10:36,410 - INFO - Processed KPIs: Revenue $10,879.92, ROAS 2.70
+2025-09-24 17:10:36,410 - INFO - Step 3: Formatting WhatsApp message...
+2025-09-24 17:10:36,410 - INFO - Formatting WhatsApp message in Portuguese...
+2025-09-24 17:10:36,410 - INFO - Portuguese message formatted successfully
+2025-09-24 17:10:36,410 - INFO - Step 4: Sending WhatsApp message...
+2025-09-24 17:10:36,410 - INFO - MOCK MODE: Simulating WhatsApp message send
+2025-09-24 17:10:36,410 - INFO - Message that would be sent:
+2025-09-24 17:10:36,410 - INFO - --------------------------------------------------
+2025-09-24 17:10:36,410 - INFO -   Faturamento
+2025-09-24 17:10:36,410 - INFO -   Site: $8,104.92
+2025-09-24 17:10:36,410 - INFO -   Amazon: $2,775.00
+2025-09-24 17:10:36,410 - INFO -   Tik Tok Shop: $0
+2025-09-24 17:10:36,410 - INFO -   Blended Sales: $10,879.92
+2025-09-24 17:10:36,410 - INFO -   
+2025-09-24 17:10:36,410 - INFO -   •  Gasto em ads: $4,025.76
+2025-09-24 17:10:36,410 - INFO -   •  ROAS: 2,70
+2025-09-24 17:10:36,410 - INFO -   •  Novos assinantes: 20
+2025-09-24 17:10:36,410 - INFO -   •  Cancelamentos: 9
+2025-09-24 17:10:36,410 - INFO -   •  Total de assinantes: 3165
+2025-09-24 17:10:36,410 - INFO -   •  CAC: $201.29
+2025-09-24 17:10:36,410 - INFO -   •  Taxa de conversão: 1.3%
+2025-09-24 17:10:36,410 - INFO - --------------------------------------------------
+2025-09-24 17:10:36,410 - INFO - Mock WhatsApp send completed successfully
+2025-09-24 17:10:36,410 - INFO - Marked 2025-09-22 as sent
+2025-09-24 17:10:36,410 - INFO - ============================================================
+2025-09-24 17:10:36,410 - INFO - SUCCESS: KPI automation completed for 2025-09-22
+2025-09-24 17:10:36,410 - INFO - Happy Aging daily KPIs sent to WhatsApp successfully!
+2025-09-24 17:10:36,411 - INFO - ============================================================
+2025-09-24 17:10:36,411 - INFO - Script exiting with code: 0
